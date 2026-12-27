@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", function() {
                     <li class="nav-item dropdown px-lg-2">
                         <a class="nav-link dropdown-toggle fw-bold text-uppercase" href="#" data-bs-toggle="dropdown">Chi Sono</a>
                         <ul class="dropdown-menu shadow border-0" style="border-radius: 15px;">
-                            <li><a class="dropdown-item" href="aggiornamento-pagina">Giuseppe Musumeci</a></li>
+                            <li><a class="dropdown-item" href="giuseppe-musumeci">Giuseppe Musumeci</a></li>
                             <li><a class="dropdown-item" href="formazione.html">Formazione</a></li>
                             <li><a class="dropdown-item" href="carriera.html">Carriera</a></li>
                         </ul>
